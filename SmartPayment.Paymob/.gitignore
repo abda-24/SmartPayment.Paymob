@@ -1,0 +1,11 @@
+## App settings
+appsettings.Development.json
+appsettings.*.json
+
+## Visual Studio
+.vs/
+*.suo
+
+## Build
+bin/
+obj/
